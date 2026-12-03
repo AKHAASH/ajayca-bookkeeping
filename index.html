@@ -2,16 +2,64 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ajay-bookkeeping</title>
+    <title>Ajay | Books review and cash runway plan for US B2B SaaS founders</title>
+    <meta
+      name="description"
+      content="One-time CFO-style review of your last 12 months of books and billing, plus a 6-12 month runway plan and 30 days of support. For US B2B SaaS founders at $500K-$5M ARR."
+    />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://ajaybookkeeping.com/" />
+    <meta property="og:title" content="Ajay | Books review and cash runway plan for US B2B SaaS founders" />
+    <meta
+      property="og:description"
+      content="One-time CFO-style review of your last 12 months of books and billing, plus a 6-12 month runway plan and 30 days of support. For US B2B SaaS founders at $500K-$5M ARR."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ajaybookkeeping.com/" />
+    <meta property="og:image" content="https://ajaybookkeeping.com/assets/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Ajay Bookkeeping & Advisory LLC",
+        "url": "https://ajaybookkeeping.com",
+        "email": "AJ@ajaybookkeeping.com",
+        "description": "One-time books review, cash runway plan and CFO-style support for US B2B SaaS founders.",
+        "areaServed": "US",
+        "founder": {
+          "@type": "Person",
+          "name": "Ajay"
+        }
+      }
+    </script>
   </head>
   <body>
-
-    <!-- ✅ ADD THIS BLOCK (VERY IMPORTANT) -->
+    <!-- Hidden static form for Netlify Forms build-time detection -->
     <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="bot-field" />
       <input type="text" name="name" />
       <input type="email" name="email" />
+      <input type="text" name="company" />
+      <select name="arr">
+        <option>Under $500K</option>
+        <option>$500K–$1M</option>
+        <option>$1M–$3M</option>
+        <option>$3M–$5M</option>
+        <option>Over $5M</option>
+      </select>
+      <select name="billing">
+        <option>Stripe</option>
+        <option>Chargebee</option>
+        <option>Paddle</option>
+        <option>Other / not sure</option>
+      </select>
       <textarea name="message"></textarea>
     </form>
 
