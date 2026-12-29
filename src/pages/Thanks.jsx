@@ -1,45 +1,33 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
-import { BOOKING_URL } from '../components/CtaBand';
-import { CalendarIcon } from '../components/Icons';
 
 export default function Thanks() {
   usePageMeta({
-    title: 'Thank you | Ajay',
-    description: 'Your message has been sent.',
+    title: 'Thank you | Ajay Bookkeeping & Advisory LLC',
+    description: 'Thanks for your request.',
     path: '/thanks',
     noindex: true,
   });
 
   return (
-    <>
-      <section className="page-hero">
-        <div className="wrap">
-          <span className="eyebrow">Message sent</span>
-          <h1>Thank you.</h1>
-          <p>
-            I&apos;ll reply within one business day. If you&apos;d like to move faster, pick a time
-            for a free call.
-          </p>
+    <section className="page-hero">
+      <div className="wrap">
+        <span className="kicker">Received</span>
+        <h1>Thank you. Your request is in.</h1>
+        <p className="lead">
+          You&rsquo;ll get a written reply, usually within one business day. If you asked for a free
+          tool, it will arrive by email.
+        </p>
+        <div className="cta-row">
+          <Link className="btn" to="/resources">
+            Browse free tools
+          </Link>
+          <Link className="btn ghost" to="/">
+            Back to home
+          </Link>
         </div>
-      </section>
-
-      <section>
-        <div className="wrap" style={{ maxWidth: 720 }}>
-          <div className="card big">
-            <span className="ico">
-              <CalendarIcon />
-            </span>
-            <h3>Book the free 15-minute call</h3>
-            <p>Bring your cash balance, monthly burn and ARR.</p>
-            <p style={{ marginTop: 16 }}>
-              <a className="btn" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                Schedule on Google Calendar
-              </a>
-            </p>
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

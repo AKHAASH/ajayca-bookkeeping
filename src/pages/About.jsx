@@ -1,20 +1,14 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
-import CtaBand from '../components/CtaBand';
+import CtaBand, { LINKEDIN_URL } from '../components/CtaBand';
 import Testimonial from '../components/Testimonial';
-import {
-  ClockIcon,
-  FileTextIcon,
-  SearchIcon,
-  ShieldCheckIcon,
-  UserIcon,
-} from '../components/Icons';
 
 export default function About() {
   usePageMeta({
-    title: 'About Ajay | Chartered Accountant and SaaS finance advisor | Ajay',
+    title: 'About Ajay | Ajay Bookkeeping & Advisory LLC',
     description:
-      'Ajay is a Chartered Accountant (ICAI), ex-PwC and QuickBooks Certified, helping US B2B SaaS founders with books review and runway planning.',
+      'Ajay founded Ajay Bookkeeping & Advisory LLC to give buyers and sellers of smaller US businesses an independent, careful Quality of Earnings review. Ex-PwC, QuickBooks Certified, fund accounting experience.',
     path: '/about',
   });
 
@@ -22,11 +16,10 @@ export default function About() {
     <>
       <section className="page-hero">
         <div className="wrap">
-          <span className="eyebrow">About</span>
-          <h1>About Ajay</h1>
-          <p>
-            Chartered Accountant, ex-PwC, and a specialist in the finances of small B2B SaaS
-            companies.
+          <span className="kicker">About</span>
+          <h1>Independent, careful and direct.</h1>
+          <p className="lead">
+            A small firm by design: you work with the person who reviews every number.
           </p>
         </div>
       </section>
@@ -34,97 +27,104 @@ export default function About() {
       <section>
         <div className="wrap split">
           <div>
-            <h2>Clean numbers. Plain answers. A plan for the cash.</h2>
+            <h2>Hi, I&apos;m Ajay.</h2>
             <p>
-              I&apos;m a Chartered Accountant (ICAI). Before starting Ajay Bookkeeping &amp; Advisory
-              LLC, I was a Senior Associate at PwC, where I worked on accounting standards and
-              analytical work for large organisations. I&apos;m also QuickBooks Certified (Level 2).
+              I founded Ajay Bookkeeping &amp; Advisory LLC to give buyers and sellers of smaller US
+              businesses something they rarely get: an independent, careful look at earnings at a
+              scope that fits their deal.
             </p>
             <p>
-              I started Ajay Bookkeeping &amp; Advisory because SaaS founders at $500K&ndash;$5M ARR
-              often get stuck between a bookkeeper who keeps the records and a full-time CFO they
-              can&apos;t yet justify. The gap in between is where cash surprises and diligence
-              problems start.
+              I trained at PwC and I&apos;m QuickBooks Certified. Alongside Quality of Earnings work,
+              I work on fund accounting for a US private credit fund, including NAV, management fees,
+              carried interest, capital calls, distributions, capital activity and rebalancing. That
+              means I&apos;m comfortable on both sides of a deal: the business&apos;s earnings and
+              the investors&apos; returns.
+            </p>
+            <p>
+              Small business books are often messy. That&apos;s not a reason to skip diligence;
+              it&apos;s the reason to do it carefully.
             </p>
             <div className="creds">
-              <span>CA (ICAI)</span>
-              <span>Ex-PwC Senior Associate</span>
-              <span>QuickBooks Certified, Level 2</span>
+              <span>Ex-PwC</span>
+              <span>QuickBooks Certified</span>
+              <span>Fund accounting experience</span>
             </div>
           </div>
           <div className="photo">
             <img
-              width="760"
-              height="760"
-              className="about-photo"
               src="/assets/ajay.jpg"
-              alt="Ajay, Chartered Accountant and founder of Ajay Bookkeeping & Advisory"
+              alt="Ajay, founder of Ajay Bookkeeping & Advisory LLC"
+              width="700"
+              height="700"
               loading="lazy"
             />
-            <span className="chip">Chartered Accountant &middot; Ex-PwC</span>
+            <span className="chip">Ajay &middot; Founder</span>
           </div>
         </div>
       </section>
 
       <section className="alt">
         <div className="wrap">
-          <h2>How I work.</h2>
-          <div className="grid3">
-            <div className="card lift">
-              <span className="ico">
-                <FileTextIcon />
-              </span>
-              <h3>Plain English</h3>
-              <p>You&apos;ll get findings you can act on, not a stack of jargon.</p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <SearchIcon />
-              </span>
-              <h3>Evidence first</h3>
-              <p>
-                Every finding points to the data behind it, and I say plainly what I couldn&apos;t
-                verify.
+          <div className="head">
+            <span className="kicker">How we work</span>
+            <h2>Three principles.</h2>
+          </div>
+          <div className="grid g3">
+            <div className="card rv">
+              <div className="ico">1</div>
+              <h3>Independent</h3>
+              <p className="muted">
+                We don&apos;t broker deals or take a side on price. Our job is to tell you what the
+                records support.
               </p>
             </div>
-            <div className="card lift">
-              <span className="ico">
-                <ClockIcon />
-              </span>
-              <h3>Responsive</h3>
-              <p>You&apos;ll hear back within one business day during your engagement.</p>
+            <div className="card rv">
+              <div className="ico">2</div>
+              <h3>Every number tied to source</h3>
+              <p className="muted">
+                Adjustments are backed by the ledger, bank statements, payroll and tax returns, not
+                by the CIM alone.
+              </p>
             </div>
-            <div className="card lift">
-              <span className="ico">
-                <ShieldCheckIcon />
-              </span>
-              <h3>Honest scope</h3>
-              <p>A review of the records provided, not an audit or a guarantee.</p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <UserIcon />
-              </span>
-              <h3>Your bookkeeper stays</h3>
-              <p>I make their job clearer with a specific fix list.</p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <ClockIcon />
-              </span>
-              <h3>Fixed timeline</h3>
-              <p>
-                A clear scope and about seven business days, so you always know what happens next.
+            <div className="card rv">
+              <div className="ico">3</div>
+              <h3>Plain English</h3>
+              <p className="muted">
+                Findings you can act on: what changes the price, what changes the terms, and what to
+                ask before closing.
               </p>
             </div>
           </div>
-          <p style={{ marginTop: 22, color: '#5b6785' }}>
-            Ajay Bookkeeping &amp; Advisory LLC, a Wyoming company. Services are delivered remotely.
-          </p>
         </div>
       </section>
 
-      <Testimonial light />
+      <section>
+        <div className="wrap split">
+          <div>
+            <span className="kicker">The company</span>
+            <h2>Ajay Bookkeeping &amp; Advisory LLC</h2>
+            <p>
+              A US company registered in Sheridan, Wyoming. We work fully remotely with clients
+              across the US, on US business hours, using video calls and secure file sharing.
+            </p>
+          </div>
+          <div className="card rv">
+            <h3>Get in touch</h3>
+            <p className="muted">
+              <a href="mailto:AJ@ajaybookkeeping.com">AJ@ajaybookkeeping.com</a>
+              <br />
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+            </p>
+            <Link className="btn dark" to="/contact">
+              Request a quote
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <Testimonial />
       <CtaBand />
     </>
   );

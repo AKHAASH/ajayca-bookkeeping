@@ -1,21 +1,12 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
-import CtaBand from '../components/CtaBand';
-import {
-  BarChartIcon,
-  CalendarIcon,
-  FileTextIcon,
-  RefreshIcon,
-  SearchIcon,
-  ShieldCheckIcon,
-  TrendUpIcon,
-} from '../components/Icons';
 
 export default function Services() {
   usePageMeta({
-    title: 'Services | Books Review, Runway Plan and ongoing support | Ajay',
+    title: 'QoE services: Readiness Check, Core QoE, QoE Plus | Ajay Bookkeeping & Advisory LLC',
     description:
-      'Books Review, Runway Plan and 30 days of support for US B2B SaaS founders, plus optional ongoing bookkeeping and support.',
+      'Quality of Earnings scoped to your deal: a pre-LOI Readiness Check, a full Core QoE, or QoE Plus for larger deals. Sell-side readiness and fund accounting too.',
     path: '/services',
   });
 
@@ -23,174 +14,155 @@ export default function Services() {
     <>
       <section className="page-hero">
         <div className="wrap">
-          <span className="eyebrow">Services</span>
-          <h1>One lead offer, and optional ongoing support.</h1>
-          <p>Start with a one-time review and plan. Keep going monthly only if it helps.</p>
-        </div>
-      </section>
-
-      <section>
-        <div className="wrap">
-          <div className="flow">
-            <div className="flowstep">
-              <b>1</b>
-              <span>Free call</span>
-            </div>
-            <i />
-            <div className="flowstep">
-              <b>2</b>
-              <span>Books Review</span>
-            </div>
-            <i />
-            <div className="flowstep">
-              <b>3</b>
-              <span>Runway Plan</span>
-            </div>
-            <i />
-            <div className="flowstep">
-              <b>4</b>
-              <span>30 days support</span>
-            </div>
-            <i />
-            <div className="flowstep dashed">
-              <b>5</b>
-              <span>Ongoing (optional)</span>
-            </div>
-          </div>
-
-          <div className="grid2" style={{ marginTop: 34 }}>
-            <div className="card big" id="review">
-              <span className="pill">STEP 1 &middot; ONE-TIME</span>
-              <span className="ico">
-                <SearchIcon />
-              </span>
-              <h3>Books Review</h3>
-              <p>A look back across your last 12 months.</p>
-              <ul className="tick">
-                <li>Bank, credit card and payment-processor reconciliation checks</li>
-                <li>Revenue recognition for annual, monthly and usage plans</li>
-                <li>Deferred revenue schedule, reconciled to the balance sheet</li>
-                <li>Accruals, prepaid and cost classification</li>
-                <li>Equity, SAFEs/notes and cap-table tie-out (flagged for your accountant)</li>
-                <li>MRR/ARR waterfall, retention, CAC payback, gross margin, burn multiple</li>
-              </ul>
-            </div>
-
-            <div className="card big" id="runway">
-              <span className="pill">STEP 2 &middot; ONE-TIME</span>
-              <span className="ico">
-                <TrendUpIcon />
-              </span>
-              <h3>Runway Plan</h3>
-              <p>A look forward, built on corrected numbers.</p>
-              <ul className="tick">
-                <li>13-week cash forecast</li>
-                <li>12-month driver-based forecast</li>
-                <li>Base, downside and hiring scenarios with your zero-cash and decision dates</li>
-                <li>Early-warning triggers: &ldquo;if X happens, do Y&rdquo;</li>
-                <li>Investor-readiness gap list and data-room checklist</li>
-                <li>Ranked 30/60/90-day action list</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="alt">
-        <div className="wrap">
-          <div className="grid2">
-            <div className="card big">
-              <span className="pill">INCLUDED</span>
-              <span className="ico">
-                <CalendarIcon />
-              </span>
-              <h3>30 days of support</h3>
-              <p>
-                For 30 days after delivery: two 45-minute calls in total and up to about four hours
-                of questions and decision support by email, with replies within one business day.
-              </p>
-            </div>
-            <div className="card big" id="monthly">
-              <span className="pill">OPTIONAL &middot; ONGOING</span>
-              <span className="ico">
-                <RefreshIcon />
-              </span>
-              <h3>Ongoing bookkeeping and support</h3>
-              <p>
-                If you want the numbers kept right month after month, ongoing bookkeeping is
-                available. Anything else you need is discussed with you and put together as a
-                customised package.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="wrap">
-          <span className="kicker">Deliverables</span>
-          <h2>What&apos;s in the report.</h2>
-          <div className="grid3">
-            <div className="card lift">
-              <span className="ico">
-                <FileTextIcon />
-              </span>
-              <h3>Plain-English summary</h3>
-              <p>What looks right, what needs attention, and what to do first.</p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <ShieldCheckIcon />
-              </span>
-              <h3>Ranked findings</h3>
-              <p>
-                Each finding rated Critical, Important or Housekeeping, with evidence and a
-                recommended fix.
-              </p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <BarChartIcon />
-              </span>
-              <h3>Excel pack</h3>
-              <p>
-                MRR waterfall, deferred revenue schedule, cash forecast and scorecard, with live
-                formulas you can reuse.
-              </p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <RefreshIcon />
-              </span>
-              <h3>Suggested adjustments</h3>
-              <p>
-                A list of journal entries for your bookkeeper to post. I don&apos;t change your
-                books unless we agree it separately.
-              </p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <ShieldCheckIcon />
-              </span>
-              <h3>Investor-readiness scorecard</h3>
-              <p>Red/amber/green on the checks a finance team runs in diligence.</p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <TrendUpIcon />
-              </span>
-              <h3>Runway plan</h3>
-              <p>Three scenarios, decision dates and triggers.</p>
-            </div>
-          </div>
-          <p className="note" style={{ marginTop: 28 }}>
-            <b>Scope.</b> The review covers the records you provide. It is not an audit. Other
-            services are discussed with you and customised to your company.
+          <span className="kicker">Services</span>
+          <h1>Quality of Earnings, scoped to your deal.</h1>
+          <p className="lead">
+            Three levels of review, each quoted in writing after a short intake form. You see the
+            scope, timeline and fee before anything starts.
           </p>
         </div>
       </section>
 
-      <CtaBand />
+      <section>
+        <div className="wrap">
+          <div className="grid g3">
+            <div className="card tier rv" id="readiness">
+              <span className="tag">Before the LOI</span>
+              <h3>QoE Readiness Check</h3>
+              <p className="muted">
+                A fast desk review to decide whether a deal deserves a full QoE, and what to ask the
+                seller first.
+              </p>
+              <ul>
+                <li>Review of the seller&apos;s P&amp;L, add-back schedule and CIM</li>
+                <li>Red flags on revenue, add-backs and owner pay</li>
+                <li>Quick revenue-to-bank sense check</li>
+                <li>A prioritised question list for the broker or seller</li>
+                <li>Short written summary</li>
+              </ul>
+              <div className="when">
+                About 3 to 5 business days &middot; Readiness fee credited toward a Core QoE if you
+                go ahead within 30 days
+              </div>
+            </div>
+
+            <div className="card tier feat rv" id="core">
+              <span className="tag">Under LOI</span>
+              <h3>Core QoE</h3>
+              <p className="muted">
+                The full Quality of Earnings report for buyers, lenders and investors.
+              </p>
+              <ul>
+                <li>Adjusted EBITDA bridge, add-back by add-back</li>
+                <li>Revenue quality and customer concentration</li>
+                <li>Proof of cash: revenue tied to bank deposits</li>
+                <li>Normalised working capital and peg support</li>
+                <li>Debt-like items and price adjustments</li>
+                <li>Written report plus a list of issues to raise before closing</li>
+              </ul>
+              <div className="when">About 14 days after records arrive</div>
+            </div>
+
+            <div className="card tier rv" id="plus">
+              <span className="tag">Bigger or messier deals</span>
+              <h3>QoE Plus</h3>
+              <p className="muted">
+                For deals with more moving parts, or where a lender needs a fuller package.
+              </p>
+              <ul>
+                <li>Everything in Core QoE</li>
+                <li>Deeper monthly proof of cash</li>
+                <li>Multiple entities or locations</li>
+                <li>Inventory or job-costing review</li>
+                <li>Lender-ready presentation of findings</li>
+              </ul>
+              <div className="when">Timeline set in your quote</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="alt" id="sell-side">
+        <div className="wrap split">
+          <div>
+            <span className="kicker">For sellers</span>
+            <h2>Sell-side readiness.</h2>
+            <p>
+              Buyers will run a QoE on your business. Running one first lets you find the weak
+              add-backs, fix the records and defend your price, instead of renegotiating it under
+              pressure.
+            </p>
+            <ul className="tick">
+              <li>Add-back schedule tested and documented</li>
+              <li>Revenue tied to bank deposits before a buyer asks</li>
+              <li>Working capital and debt-like items understood early</li>
+              <li>A clean story for your broker and buyers</li>
+            </ul>
+          </div>
+          <div className="card rv">
+            <h3>What&apos;s not included</h3>
+            <p className="muted">So expectations are clear from the start:</p>
+            <ul className="tick x">
+              <li>An audit or any other attest engagement</li>
+              <li>A valuation opinion or fairness opinion</li>
+              <li>Tax returns or legal advice</li>
+              <li>A guarantee of any deal outcome</li>
+            </ul>
+            <p className="small muted" style={{ marginTop: 14 }}>
+              Every engagement is a review of the records provided.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="dark" id="fund">
+        <div className="wrap fund">
+          <div>
+            <span className="kicker">Fund accounting</span>
+            <h2>The investor side of the deal.</h2>
+            <p style={{ color: '#b8c3d8' }}>
+              Ajay also works on fund accounting for a US private credit fund. For independent
+              sponsors and small funds, that experience helps when deal structures, investor returns
+              and reporting need to be right.
+            </p>
+          </div>
+          <div>
+            <div className="pills" style={{ marginBottom: 18 }}>
+              <span>NAV</span>
+              <span>Management fees</span>
+              <span>Carried interest</span>
+              <span>Capital calls</span>
+              <span>Distributions</span>
+              <span>Capital activity</span>
+              <span>Rebalancing</span>
+            </div>
+            <p style={{ color: '#b8c3d8' }}>
+              Interested in deal-level investor reporting, such as a waterfall showing capital
+              calls, distributions, preferred return, fees and promote?{' '}
+              <Link to="/contact" style={{ color: 'var(--gold2)' }}>
+                Ask in your quote request &rarr;
+              </Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="wrap">
+          <div className="head">
+            <span className="kicker">Pricing</span>
+            <h2>A written quote for every deal.</h2>
+            <p className="lead">
+              Fees depend on the size of the business, the number of entities and bank accounts, and
+              the state of the records. You get a fixed fee in writing, with an engagement letter,
+              before any work or payment.
+            </p>
+          </div>
+          <Link className="btn dark" to="/contact">
+            Request a quote &rarr;
+          </Link>
+        </div>
+      </section>
     </>
   );
 }

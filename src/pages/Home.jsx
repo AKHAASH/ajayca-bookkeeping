@@ -3,464 +3,378 @@ import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
 import CtaBand, { BOOKING_URL } from '../components/CtaBand';
 import Testimonial from '../components/Testimonial';
-import {
-  BarChartIcon,
-  CalendarIcon,
-  ClockIcon,
-  DollarIcon,
-  FileTextIcon,
-  LayersIcon,
-  LockIcon,
-  RefreshIcon,
-  TrendUpIcon,
-  UserIcon,
-} from '../components/Icons';
 
 export default function Home() {
   usePageMeta({
-    title: 'Ajay | Books review and cash runway plan for US B2B SaaS founders',
+    title:
+      'Independent Quality of Earnings (QoE) for US business buyers and sellers | Ajay Bookkeeping & Advisory LLC',
     description:
-      'One-time CFO-style review of your last 12 months of books and billing, plus a 6-12 month runway plan and 30 days of support. For US B2B SaaS founders at $500K-$5M ARR.',
+      'Know the real EBITDA before you sign the LOI. Independent Quality of Earnings and financial due diligence for buyers and sellers of US businesses with $300K to $3M+ EBITDA.',
     path: '/',
   });
 
   return (
     <>
       <section className="hero">
-        <div className="wrap grid">
+        <div className="wrap hero-grid">
           <div>
-            <span className="eyebrow">For US B2B SaaS founders &middot; $500K&ndash;$5M ARR</span>
+            <span className="kicker">Independent Quality of Earnings</span>
             <h1>
-              Know your <em>cash runway.</em> Trust your numbers.
+              Know the <em>real EBITDA</em> before you sign the LOI.
             </h1>
             <p className="lead">
-              A one-time, CFO-style review of your last 12 months of books and billing data, with a
-              6&ndash;12 month runway plan and 30 days of support. You keep your bookkeeper. You
-              don&apos;t need a full-time CFO.
+              Independent Quality of Earnings and financial due diligence for buyers and sellers of
+              US businesses with $300K to $3M+ EBITDA, including search funders, SBA-financed buyers
+              and independent sponsors.
             </p>
-            <div className="cta">
-              <a className="btn" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                Book a free 15-minute call
-              </a>
-              <Link className="btn ghost" to="/how-it-works">
-                See how it works
+            <div className="cta-row">
+              <Link className="btn" to="/contact">
+                Request a quote &rarr;
+              </Link>
+              <Link className="btn ghost" to="/resources">
+                Free EBITDA Red Flag Checklist
               </Link>
             </div>
             <div className="trust">
-              <span>
-                <b>CA (ICAI)</b>
-              </span>
-              <span>
-                <b>Ex-PwC</b> Senior Associate
-              </span>
-              <span>
-                <b>QuickBooks</b> Certified, Level 2
-              </span>
+              <span>Written quote within 1 business day</span>
+              <span>No calls required</span>
+              <span>Read-only access, never your bank logins</span>
             </div>
           </div>
 
           <div
-            className="dash"
+            className="bridge rv"
             role="img"
-            aria-label="Illustrative dashboard showing MRR, cash, deferred revenue and a runway chart in three scenarios"
+            aria-label="Illustrative EBITDA bridge from 1.2 million dollars claimed to 1.0 million dollars supported"
           >
-            <div className="dash-top">
-              <i />
-              <i />
-              <i />
-              <span>Runway snapshot &middot; illustrative</span>
-            </div>
-            <div className="kpis">
-              <div>
-                <small>MRR</small>
-                <b>$96K</b>
-                <em className="up">&#9650; steady</em>
-              </div>
-              <div>
-                <small>Cash</small>
-                <b>$410K</b>
-                <em className="dn">&#9660; falling</em>
-              </div>
-              <div>
-                <small>Deferred revenue</small>
-                <b>$188K</b>
-                <em>owed service</em>
-              </div>
-            </div>
-            <svg viewBox="0 0 420 190" className="dchart">
-              <g stroke="#e6ebf5">
-                <line x1="30" y1="20" x2="410" y2="20" />
-                <line x1="30" y1="60" x2="410" y2="60" />
-                <line x1="30" y1="100" x2="410" y2="100" />
-                <line x1="30" y1="140" x2="410" y2="140" />
-              </g>
-              <line x1="30" y1="160" x2="410" y2="160" stroke="#14213d" strokeWidth="1.5" />
-              <polyline
-                points="30,34 80,48 130,63 180,80 230,100 280,121 330,142 385,160"
-                fill="none"
-                stroke="#1f9d6b"
-                strokeWidth="3"
-              />
-              <polyline
-                points="30,34 80,52 130,76 180,102 230,132 275,158 288,160"
-                fill="none"
-                stroke="#d64545"
-                strokeWidth="3"
-              />
-              <polyline
-                points="30,34 80,45 130,57 180,67 230,78 280,88 330,98 400,108"
-                fill="none"
-                stroke="#1a56aa"
-                strokeWidth="3"
-                strokeDasharray="7 5"
-              />
-              <line
-                x1="180"
-                y1="14"
-                x2="180"
-                y2="160"
-                stroke="#f5b82e"
-                strokeWidth="2"
-                strokeDasharray="4 4"
-              />
-              <rect x="124" y="2" width="112" height="20" rx="10" fill="#f5b82e" />
-              <text
-                x="180"
-                y="16"
-                fontSize="11"
-                fontWeight="700"
-                textAnchor="middle"
-                fill="#0a1a3a"
-              >
-                Decision date
-              </text>
-              <text x="30" y="180" fontSize="10.5" fill="#5b6785">
-                Today
-              </text>
-              <text x="372" y="180" fontSize="10.5" fill="#5b6785">
-                Month 12
-              </text>
-            </svg>
-            <div className="legend">
+            <h3>From the broker&apos;s EBITDA to the real one</h3>
+            <div className="sub">What a Quality of Earnings review typically tests</div>
+            <div className="brow">
               <span>
-                <i className="g" />
-                Base
+                Seller&apos;s adjusted EBITDA (from the CIM)
+                <div className="bar">
+                  <i style={{ width: '100%' }} />
+                </div>
               </span>
+              <b>$1,200K</b>
+            </div>
+            <div className="brow neg">
               <span>
-                <i className="r" />
-                Downside
+                Owner pay added back, no replacement manager cost
+                <div className="bar">
+                  <i style={{ width: '8%' }} />
+                </div>
               </span>
+              <b>&minus;$90K</b>
+            </div>
+            <div className="brow neg">
               <span>
-                <i className="b" />
-                Growth case
+                &ldquo;One-time&rdquo; repairs that show up every year
+                <div className="bar">
+                  <i style={{ width: '4%' }} />
+                </div>
               </span>
+              <b>&minus;$45K</b>
             </div>
-            <small className="dnote">
-              Illustrative example only. Your free call uses your own numbers.
-            </small>
-          </div>
-        </div>
-      </section>
-
-      <section className="strip">
-        <div className="wrap">
-          <div className="stats">
-            <div>
-              <span className="ico">
-                <ClockIcon />
+            <div className="brow neg">
+              <span>
+                Personal expenses added back without receipts
+                <div className="bar">
+                  <i style={{ width: '4%' }} />
+                </div>
               </span>
-              <b>About 7 business days</b>
-              <span>from receiving your data</span>
+              <b>&minus;$35K</b>
             </div>
-            <div>
-              <span className="ico">
-                <LockIcon />
+            <div className="brow neg">
+              <span>
+                Revenue that doesn&apos;t tie to bank deposits
+                <div className="bar">
+                  <i style={{ width: '4%' }} />
+                </div>
               </span>
-              <b>Read-only access</b>
-              <span>to your books and billing</span>
+              <b>&minus;$30K</b>
             </div>
-            <div>
-              <span className="ico">
-                <UserIcon />
-              </span>
-              <b>Your bookkeeper stays</b>
-              <span>no switch needed</span>
+            <div className="brow tot">
+              <span>EBITDA a buyer can rely on</span>
+              <b>$1,000K</b>
             </div>
-            <div>
-              <span className="ico">
-                <CalendarIcon />
-              </span>
-              <b>30 days of support</b>
-              <span>after the report</span>
+            <div className="hit">
+              At a 5x multiple, <b>$200K of add-backs that don&apos;t hold up = $1,000,000 overpaid.</b>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="wrap">
-          <span className="kicker">Sound familiar?</span>
-          <h2>If any of these sound familiar, we should talk.</h2>
-          <p className="sub">
-            These are the questions SaaS founders tell me keep them up at night. Most can be
-            answered from data you already have.
-          </p>
-          <div className="grid3">
-            <div className="card lift">
-              <span className="ico">
-                <TrendUpIcon />
-              </span>
-              <h3>&ldquo;MRR is up, but the bank balance is down.&rdquo;</h3>
-              <p>
-                Annual plans, refunds, fees and timing can make revenue, billings and cash tell
-                three different stories. I show you which is which.
-              </p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <RefreshIcon />
-              </span>
-              <h3>&ldquo;Stripe doesn&apos;t match our books.&rdquo;</h3>
-              <p>
-                Payouts, fees, disputes and sales tax often land in the wrong place. A
-                reconciliation shows where the gap is and what it does to reported revenue.
-              </p>
-            </div>
-            <div className="card lift">
-              <span className="ico">
-                <LayersIcon />
-              </span>
-              <h3>&ldquo;An investor asked for a deferred revenue schedule.&rdquo;</h3>
-              <p>
-                If you can&apos;t produce one quickly, that is a diligence flag. I build it from
-                your billing data and check it against your balance sheet.
-              </p>
-            </div>
+            <div className="illus">Illustrative example, not a client result.</div>
           </div>
         </div>
       </section>
 
       <section className="alt">
+        <div className="wrap center">
+          <div className="head center">
+            <span className="kicker">Why it matters</span>
+            <h2>Small add-back errors become big price errors.</h2>
+            <p className="lead">
+              You don&apos;t pay for EBITDA. You pay a multiple of it. Every dollar of earnings that
+              isn&apos;t real is multiplied into the price.
+            </p>
+          </div>
+          <div className="math rv">
+            <div className="n">
+              <b>$300K</b>
+              <span>add-backs that won&apos;t survive</span>
+            </div>
+            <div className="op">&times;</div>
+            <div className="n">
+              <b>6x</b>
+              <span>purchase multiple</span>
+            </div>
+            <div className="op">=</div>
+            <div className="n red">
+              <b>$1.8M</b>
+              <span>overpaid at close</span>
+            </div>
+          </div>
+          <p className="muted small">Illustrative math. Your multiple and numbers will differ.</p>
+        </div>
+      </section>
+
+      <section>
         <div className="wrap">
-          <span className="kicker">The path</span>
-          <h2>One clear path, from a free call to a plan you can act on.</h2>
-          <p className="sub">Every step has a defined scope and a written deliverable.</p>
-          <div className="steps3">
-            <div className="stepcard">
-              <div className="num">1</div>
-              <h3>Free 15-minute call</h3>
+          <div className="head">
+            <span className="kicker">What we check</span>
+            <h2>Six places where earnings quietly fall apart.</h2>
+            <p className="lead">
+              Every number is tied back to source records: the general ledger, bank statements, tax
+              returns and payroll.
+            </p>
+          </div>
+          <div className="grid g3">
+            <div className="card rv">
+              <div className="ico">1</div>
+              <h3>Revenue quality</h3>
               <p>
-                Bring five numbers. You leave with your runway in three scenarios and the first
-                things I&apos;d check in your books.
+                Customer concentration, one-time projects, price increases just before sale, and
+                revenue recognised before it&apos;s earned.
               </p>
             </div>
-            <div className="stepcard">
-              <div className="num">2</div>
-              <h3>Books Review</h3>
+            <div className="card rv">
+              <div className="ico">2</div>
+              <h3>Add-backs</h3>
               <p>
-                I review 12 months of books and billing data (read-only access): reconciliations,
-                revenue recognition, deferred revenue, margins and your SaaS metrics.
+                Each add-back tested for support and for whether it really goes away under a new
+                owner. &ldquo;One-time&rdquo; costs that recur get caught.
               </p>
             </div>
-            <div className="stepcard">
-              <div className="num">3</div>
-              <h3>Runway Plan + 30 days</h3>
+            <div className="card rv">
+              <div className="ico">3</div>
+              <h3>Owner pay and missing costs</h3>
               <p>
-                A CFO-style report with a 6&ndash;12 month runway plan and a ranked fix list, then
-                30 days of questions and decision support.
+                What it really costs to replace the owner, plus family on payroll, unpaid rent and
+                costs the business will soon need.
+              </p>
+            </div>
+            <div className="card rv">
+              <div className="ico">4</div>
+              <h3>Proof of cash</h3>
+              <p>
+                Reported revenue tied to bank deposits month by month. The single test that catches
+                more problems than any other.
+              </p>
+            </div>
+            <div className="card rv">
+              <div className="ico">5</div>
+              <h3>Working capital</h3>
+              <p>
+                A normalised peg so you don&apos;t buy a business with stretched payables, old
+                receivables or customer deposits you&apos;ll have to honour.
+              </p>
+            </div>
+            <div className="card rv">
+              <div className="ico">6</div>
+              <h3>Debt-like items</h3>
+              <p>
+                Deferred revenue, unpaid taxes, sales tax exposure, accrued bonuses and anything else
+                that should come off the price.
               </p>
             </div>
           </div>
-          <p style={{ marginTop: 28 }}>
-            <Link className="btn dark" to="/services">
-              Explore the services
+        </div>
+      </section>
+
+      <section className="dark">
+        <div className="wrap">
+          <div className="head">
+            <span className="kicker">Services</span>
+            <h2>Three levels, scoped to your deal.</h2>
+            <p className="lead" style={{ color: '#b8c3d8' }}>
+              Every engagement is quoted in writing after a short intake form. No surprises, no
+              hourly meter.
+            </p>
+          </div>
+          <div className="grid g3">
+            <div className="card rv">
+              <div className="ico">R</div>
+              <h3>QoE Readiness Check</h3>
+              <p>
+                A fast pre-LOI desk review of the seller&apos;s numbers and add-back schedule. Tells
+                you whether the deal deserves a full QoE.
+              </p>
+              <p className="small" style={{ color: 'var(--gold2)' }}>
+                About 3 to 5 business days
+              </p>
+            </div>
+            <div className="card rv">
+              <div className="ico">C</div>
+              <h3>Core QoE</h3>
+              <p>
+                The full Quality of Earnings report: adjusted EBITDA bridge, revenue and proof of
+                cash, working capital and debt-like items.
+              </p>
+              <p className="small" style={{ color: 'var(--gold2)' }}>
+                About 14 days after records arrive
+              </p>
+            </div>
+            <div className="card rv">
+              <div className="ico">P</div>
+              <h3>QoE Plus</h3>
+              <p>
+                For larger or messier deals: deeper proof of cash, multiple entities, inventory or
+                job costing, and a lender-ready package.
+              </p>
+              <p className="small" style={{ color: 'var(--gold2)' }}>
+                Scoped to the deal
+              </p>
+            </div>
+          </div>
+          <p style={{ marginTop: 30 }}>
+            <Link className="btn" to="/services">
+              See what each includes &rarr;
             </Link>
           </p>
         </div>
       </section>
 
       <section>
-        <div className="wrap split">
-          <div>
-            <span className="kicker">On the free call</span>
-            <h2>What you&apos;ll see on the free call.</h2>
-            <p className="sub" style={{ marginBottom: 12 }}>
-              Five things most SaaS founders have never seen about their own company.
-            </p>
-            <ul className="tick">
-              <li>
-                <b>Runway Reality Check:</b> your zero-cash date in three scenarios, plus your
-                &ldquo;decision date&rdquo;.
-              </li>
-              <li>
-                <b>Three Numbers Test:</b> MRR vs billings vs booked revenue vs cash, and where they
-                differ.
-              </li>
-              <li>
-                <b>Deferred Revenue Check:</b> what your balance sheet should say about annual plans.
-              </li>
-              <li>
-                <b>Investor-Readiness Scorecard:</b> 20 red/amber/green checks, with your top three
-                reds.
-              </li>
-              <li>
-                <b>Red-Flag Radar:</b> the ten things investors&apos; finance teams most often find
-                in SaaS books.
-              </li>
-            </ul>
-            <p style={{ marginTop: 22 }}>
-              <a className="btn" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                Book the free call
-              </a>
+        <div className="wrap">
+          <div className="head">
+            <span className="kicker">How it works</span>
+            <h2>From intake form to written report. No calls required.</h2>
+          </div>
+          <div className="grid g4 steps">
+            <div className="step rv">
+              <h3>Tell us about the deal</h3>
+              <p className="muted">
+                A short intake form: the business, the deal stage and what records exist.
+              </p>
+            </div>
+            <div className="step rv">
+              <h3>Get a written quote</h3>
+              <p className="muted">
+                Scope, timeline and fee by email, with an engagement letter. Nothing is paid before
+                you sign.
+              </p>
+            </div>
+            <div className="step rv">
+              <h3>Share records securely</h3>
+              <p className="muted">
+                Exports and statements through a secure link. Read-only, never bank logins.
+              </p>
+            </div>
+            <div className="step rv">
+              <h3>Receive your report</h3>
+              <p className="muted">
+                A clear written report with the adjusted EBITDA bridge and the questions to raise
+                before closing.
+              </p>
+            </div>
+          </div>
+          <p style={{ marginTop: 26 }}>
+            <Link to="/how-it-works">See the full process and document list &rarr;</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="alt">
+        <div className="wrap">
+          <div className="head">
+            <span className="kicker">Who we help</span>
+            <h2>Built for the deals big firms skip.</h2>
+            <p className="lead">
+              Lower middle market deals deserve the same careful look at earnings as large ones, at
+              a scope that fits.
             </p>
           </div>
-          <div className="card scorecard">
-            <span className="pill">SAMPLE DATA</span>
-            <h3>Investor-Readiness Scorecard</h3>
-            <p style={{ marginBottom: 12 }}>An example of how a result is shown.</p>
-            <div className="bar">
-              <i className="g" style={{ width: '55%' }} />
-              <i className="a" style={{ width: '30%' }} />
-              <i className="r" style={{ width: '15%' }} />
+          <div className="grid g3">
+            <div className="card rv">
+              <div className="ico">B</div>
+              <h3>Buyers</h3>
+              <p>
+                Search funders, SBA-financed buyers and independent sponsors who need to trust the
+                EBITDA before the LOI, and show lenders and investors why.
+              </p>
+              <Link to="/who-we-help#buyers">For buyers &rarr;</Link>
             </div>
-            <div className="score">
-              <span>
-                <i className="dot g" />
-                11 green
-              </span>
-              <span>
-                <i className="dot a" />6 amber
-              </span>
-              <span>
-                <i className="dot r" />3 red
-              </span>
+            <div className="card rv">
+              <div className="ico">S</div>
+              <h3>Sellers</h3>
+              <p>
+                Owners preparing to sell who want to find the weak add-backs first, so the price
+                holds through the buyer&apos;s diligence.
+              </p>
+              <Link to="/who-we-help#sellers">For sellers &rarr;</Link>
             </div>
-            <ul className="tick">
-              <li>Bank accounts reconciled monthly</li>
-              <li>Stripe clearing account explained</li>
-              <li>Deferred revenue schedule exists</li>
-              <li style={{ color: '#a33' }}>Annual plans booked on payment date</li>
-              <li style={{ color: '#a33' }}>No 13-week cash forecast</li>
-            </ul>
+            <div className="card rv">
+              <div className="ico">P</div>
+              <h3>Referral partners</h3>
+              <p>
+                Brokers, M&amp;A lawyers, lenders and CPAs who want a dependable QoE resource for
+                their clients&apos; deals.
+              </p>
+              <Link to="/who-we-help#partners">For partners &rarr;</Link>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="navy">
-        <div className="wrap">
-          <span className="kicker gold">The review</span>
-          <h2>What I check in your books.</h2>
-          <p className="sub">
-            The areas where SaaS books most often go wrong, and where it matters most to investors
-            and acquirers.
-          </p>
-          <div className="grid3">
-            <div className="card">
-              <span className="ico">
-                <FileTextIcon />
-              </span>
-              <h3>Revenue recognition</h3>
-              <p>
-                Revenue recognised across the service period, with setup fees, credits and refunds
-                handled correctly.
-              </p>
-            </div>
-            <div className="card">
-              <span className="ico">
-                <LayersIcon />
-              </span>
-              <h3>Deferred revenue</h3>
-              <p>A schedule built from billing data and reconciled to the balance sheet.</p>
-            </div>
-            <div className="card">
-              <span className="ico">
-                <RefreshIcon />
-              </span>
-              <h3>Billing-to-bank tie-out</h3>
-              <p>
-                Stripe or Chargebee payouts, fees, refunds and disputes matched to the bank and the
-                books.
-              </p>
-            </div>
-            <div className="card">
-              <span className="ico">
-                <DollarIcon />
-              </span>
-              <h3>Gross margin and costs</h3>
-              <p>
-                Hosting, support and payment costs classified so your SaaS gross margin is honest.
-              </p>
-            </div>
-            <div className="card">
-              <span className="ico">
-                <BarChartIcon />
-              </span>
-              <h3>SaaS metrics</h3>
-              <p>
-                MRR and ARR waterfall, retention, CAC payback and burn multiple, each with a written
-                definition.
-              </p>
-            </div>
-            <div className="card">
-              <span className="ico">
-                <TrendUpIcon />
-              </span>
-              <h3>Cash and runway</h3>
-              <p>
-                A 13-week cash view and a 12-month forecast with base, downside and hiring
-                scenarios.
-              </p>
-            </div>
+      <section className="dark">
+        <div className="wrap fund">
+          <div>
+            <span className="kicker">Also</span>
+            <h2>Fund accounting for sponsors and funds.</h2>
+            <p style={{ color: '#b8c3d8' }}>
+              Alongside Quality of Earnings, Ajay works on fund accounting for a US private credit
+              fund. That means the investor side of a deal is familiar ground too.
+            </p>
+            <Link to="/services#fund" style={{ color: 'var(--gold2)' }}>
+              More on fund accounting &rarr;
+            </Link>
+          </div>
+          <div className="pills">
+            <span>NAV</span>
+            <span>Management fees</span>
+            <span>Carried interest</span>
+            <span>Capital calls</span>
+            <span>Distributions</span>
+            <span>Capital activity</span>
+            <span>Rebalancing</span>
           </div>
         </div>
       </section>
 
       <section>
-        <div className="wrap">
-          <div className="grid2">
-            <div className="card fit">
-              <h3>This is a fit if&hellip;</h3>
-              <ul className="tick">
-                <li>You run a US B2B SaaS company, roughly $500K&ndash;$5M ARR.</li>
-                <li>
-                  You already have a bookkeeper or accountant and want a second, SaaS-specialist
-                  view.
-                </li>
-                <li>
-                  You are planning a raise, a hire, or simply want to sleep better about cash.
-                </li>
-                <li>
-                  You bill through Stripe, Chargebee or similar, and use QuickBooks or Xero.
-                </li>
-              </ul>
-            </div>
-            <div className="card notfit">
-              <h3>This is not&hellip;</h3>
-              <ul className="tick ux x">
-                <li>An audit, certification or tax return.</li>
-                <li>A promise that you&apos;ll raise money.</li>
-                <li>A replacement for your bookkeeper (I hand them a clear fix list).</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="alt">
         <div className="wrap split">
           <div>
-            <span className="kicker">Your advisor</span>
+            <span className="kicker">Who you work with</span>
             <h2>Hi, I&apos;m Ajay.</h2>
             <p>
-              I&apos;m a Chartered Accountant (ICAI) and former Senior Associate at PwC, QuickBooks
-              Certified (Level 2). I started Ajay Bookkeeping &amp; Advisory to give SaaS founders
-              what large finance teams get: clean numbers, plain-English answers and a plan for the
-              cash.
+              I founded Ajay Bookkeeping &amp; Advisory LLC to give buyers and sellers of smaller
+              businesses an independent, careful look at earnings before money changes hands. I
+              trained at PwC, I&apos;m QuickBooks Certified, and I also work on fund accounting for
+              a US private credit fund.
             </p>
+            <p>You deal with me directly, from the first question to the final report.</p>
             <div className="creds">
-              <span>CA (ICAI)</span>
               <span>Ex-PwC</span>
-              <span>QuickBooks Certified L2</span>
+              <span>QuickBooks Certified</span>
+              <span>Fund accounting</span>
             </div>
             <p style={{ marginTop: 18 }}>
               <Link to="/about">More about me &rarr;</Link>
@@ -468,14 +382,13 @@ export default function Home() {
           </div>
           <div className="photo">
             <img
-              className="about-photo"
               src="/assets/ajay.jpg"
-              alt="Ajay, Chartered Accountant and founder of Ajay Bookkeeping & Advisory"
-              width="760"
-              height="760"
+              alt="Ajay, founder of Ajay Bookkeeping & Advisory LLC"
+              width="700"
+              height="700"
               loading="lazy"
             />
-            <span className="chip">Chartered Accountant &middot; Ex-PwC</span>
+            <span className="chip">Ajay &middot; Independent Quality of Earnings</span>
           </div>
         </div>
       </section>
@@ -483,56 +396,57 @@ export default function Home() {
       <Testimonial />
 
       <section>
-        <div className="wrap" style={{ maxWidth: 820 }}>
-          <span className="kicker">FAQ</span>
-          <h2>Questions founders ask.</h2>
+        <div className="wrap" style={{ maxWidth: 860 }}>
+          <div className="head">
+            <span className="kicker">Questions</span>
+            <h2>Good questions to ask first.</h2>
+          </div>
           <details>
-            <summary>Is this an audit?</summary>
+            <summary>Is a Quality of Earnings review an audit?</summary>
             <p>
-              No. It is a review of the records you provide. An audit is a separate, formal
-              assurance engagement. I tell you what I found, what it means and how to fix it.
+              No. It is a review of the records provided, focused on whether reported earnings are
+              real and repeatable. It is not an audit, attest engagement or guarantee, and it does
+              not replace legal or tax advice.
             </p>
           </details>
           <details>
-            <summary>Do you replace my bookkeeper?</summary>
+            <summary>Do you need my bank or accounting logins?</summary>
             <p>
-              No. I review the work and give them a clear list of suggested adjustments. Many
-              bookkeepers welcome a SaaS specialist&apos;s second look.
+              No. We work from exports and statements shared through a secure link. Read-only access
+              is fine if that&apos;s easier for you, but we never ask for bank logins.
             </p>
           </details>
           <details>
-            <summary>What access do you need?</summary>
+            <summary>How long does it take?</summary>
             <p>
-              Read-only access to your accounting file and billing reports, plus bank statements as
-              PDFs or CSVs.
+              A Readiness Check usually takes 3 to 5 business days. A Core QoE usually takes about
+              14 days after the records arrive. Your quote gives the exact timeline.
             </p>
           </details>
           <details>
-            <summary>How long does the review take?</summary>
+            <summary>What if the books are messy?</summary>
             <p>
-              About seven business days from when I have your data. You also get two 45-minute
-              calls and 30 days of follow-up questions.
+              That&apos;s common in smaller businesses and it&apos;s exactly when a QoE matters
+              most. We&apos;ll tell you in the quote what extra work is needed, before you commit.
             </p>
           </details>
           <details>
-            <summary>What does it cost?</summary>
+            <summary>Do I have to get on a call?</summary>
             <p>
-              The scope and fee are agreed in writing before any work starts. We&apos;ll talk
-              through it after the free call, once I know what your company needs.
+              No. Everything can run by email and secure file sharing. If you&apos;d like a call,
+              you can{' '}
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+                book 15 minutes
+              </a>{' '}
+              any time.
             </p>
           </details>
           <details>
-            <summary>I mainly need a bookkeeper. Can I book here too?</summary>
+            <summary>Where are you based?</summary>
             <p>
-              Yes. Book the free 15-minute call, tell me what you need, and we will put together an
-              ongoing bookkeeping package that fits your company.
-            </p>
-          </details>
-          <details>
-            <summary>Can I keep working with you afterwards?</summary>
-            <p>
-              Yes, if it helps. Some founders add ongoing bookkeeping. Anything beyond the review
-              is optional and put together as a customised package for your company.
+              Ajay Bookkeeping &amp; Advisory LLC is registered in Sheridan, Wyoming. We work
+              fully remotely with clients across the US, on US business hours, over video calls
+              and secure file sharing.
             </p>
           </details>
         </div>
